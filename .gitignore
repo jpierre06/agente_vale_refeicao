@@ -1,0 +1,8 @@
+# Ignorar diretório de teste
+teste/
+
+# Ignorar arquivos de envoriment    
+.env
+
+# Ignorar base de dados SQLite
+dados/base_dados/*
